@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IdentityGuard</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #17243a;
+}
+header {
+  background: #102747;
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+.logo { font-size: 28px; font-weight: bold; }
+nav { margin-top: 15px; }
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: #dce9fa;
+}
+.hero h1 { font-size: 38px; }
+.hero p { font-size: 18px; }
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0001;
+}
+button {
+  background: #1766c2;
+  color: white;
+  border: 0;
+  padding: 13px 22px;
+  border-radius: 7px;
+  font-size: 16px;
+}
+input {
+  padding: 12px;
+  width: 100%;
+  margin: 10px 0;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+footer {
+  background: #102747;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">IdentityGuard</div>
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Protect Your Identity. Protect Your Future.</h1>
+<p>Helping people understand and protect their digital identity.</p>
+<button onclick="document.getElementById('services').scrollIntoView()">
+Explore Services
+</button>
+</section>
+
+<div class="container">
+
+<section class="card" id="about">
+<h2>About IdentityGuard</h2>
+<p>IdentityGuard is dedicated to helping individuals learn about online privacy, identity protection, and digital security.</p>
+</section>
+
+<section class="card" id="services">
+<h2>Our Services</h2>
+<h3>Identity Protection Education</h3>
+<p>Learn ways to protect your personal information online.</p>
+<h3>Digital Privacy Awareness</h3>
+<p>Understand online risks and how to stay safer.</p>
+<h3>Security Resources</h3>
+<p>Discover helpful resources for protecting your digital life.</p>
+</section>
+
+<section class="card" id="contact">
+<h2>Contact Us</h2>
+<p>Interested in learning more about IdentityGuard?</p>
+<p>Email: contact@example.com</p>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 IdentityGuard. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
